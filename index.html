@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recrutement Santana</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1557683316-973673baf926?w=800');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      color: white;
+    }
+
+    .logo {
+      font-size: 42px;
+      font-weight: 900;
+      color: #00ff7f;
+      letter-spacing: 4px;
+      text-shadow: 0 0 15px #00ff7f;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .slogan {
+      font-size: 14px;
+      color: #ccc;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(60, 60, 60, 0.8);
+      color: white;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #aaa;
+    }
+
+    input:focus,
+    textarea:focus {
+      background: rgba(80, 80, 80, 0.9);
+      box-shadow: 0 0 0 2px #00ff7f;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 16px;
+      background: #00ff7f;
+      color: #000;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #00e06b;
+      transform: scale(1.02);
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 14px;
+      color: #00ff7f;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">SANTANA</div>
+    <div class="subtitle">RECRUTEMENT DU CLAN</div>
+    <div class="slogan">
+      Rejoins la famille Santana. Loyauté<br>
+      • Respect • Force
+    </div>
+
+    <form action="https://formspree.io/f/meajjyar" method="POST">
+      <input type="text" name="nom" placeholder="Nom" required>
+      <input type="text" name="prenom" placeholder="Prénom" required>
+      <input type="text" name="pseudo" placeholder="Pseudo" required>
+      <input type="number" name="age" placeholder="Âge" required>
+      <input type="tel" name="whatsapp" placeholder="Numéro WhatsApp" required>
+      <textarea name="motivation" placeholder="Pourquoi veux-tu rejoindre Santana ?" required></textarea>
+      
+      <button type="submit">ENVOYER MA CANDIDATURE</button>
+    </form>
+
+    <div class="footer">
+      🔥 Force • Honneur • Respect 🔥
+    </div>
+  </div>
+</body>
+</html>
